@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>YouTube Ad Skipper</title>
+  <style>
+    body {
+      width: 245px;
+      margin: 0;
+      padding: 14px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #141414;
+      color: #f1f1f1;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .title {
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px;
+      background: #202020;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+    input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      cursor: pointer;
+    }
+    .badge {
+      font-weight: 600;
+      color: #4ade80;
+    }
+    .reset-btn {
+      width: 100%;
+      padding: 6px 10px;
+      border: 1px solid #333;
+      border-radius: 6px;
+      background: #262626;
+      color: #d4d4d4;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .reset-btn:hover {
+      background: #303030;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="title">YouTube Ad Skipper</span>
+  </div>
+  <div class="row">
+    <label for="toggleEnabled">Kích hoạt (Alt+S)</label>
+    <input type="checkbox" id="toggleEnabled" checked />
+  </div>
+  <div class="row">
+    <span>Đã bỏ qua</span>
+    <span class="badge" id="skippedCount">0</span>
+  </div>
+  <button class="reset-btn" id="resetBtn">Đặt lại bộ đếm</button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
