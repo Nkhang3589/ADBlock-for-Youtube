@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "YouTube Ad Skipper",
-  "version": "1.0.0",
-  "description": "Tự động tua qua quảng cáo video và hỗ trợ phím tắt Alt+S trên YouTube Web.",
+  "version": "1.1.0",
+  "description": "Lọc quảng cáo từ dữ liệu API YouTube (/youtubei/v1/player) và hỗ trợ phím tắt Alt+S.",
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
@@ -29,12 +29,23 @@
         "https://www.youtube.com/*"
       ],
       "js": [
+        "inject.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
         "content.js"
       ],
       "css": [
         "styles.css"
       ],
-      "run_at": "document_start"
+      "run_at": "document_start",
+      "world": "ISOLATED"
     }
   ]
 }

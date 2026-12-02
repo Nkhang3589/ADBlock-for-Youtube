@@ -1,15 +1,15 @@
-# YouTube Ad Skipper (Manifest V3)
+# ADBlock for YouTube (Manifest V3)
 
-Extension trình duyệt Chromium (Chrome, Edge, Brave, Cốc Cốc) tự động tắt tiếng, tua nhanh và bấm nút bỏ qua quảng cáo trên YouTube Web mà không chặn request mạng.
+Extension trình duyệt Chromium (Chrome, Edge, Brave, Cốc Cốc) lọc quảng cáo trực tiếp từ dữ liệu API YouTube (`/youtubei/v1/player`, `/youtubei/v1/next`) kết hợp tua dự phòng và phím tắt `Alt + S`.
 
-## Tính năng
-- Tự động tắt tiếng và tua nhanh video quảng cáo, sau đó khôi phục âm lượng và tốc độ phát ban đầu.
-- Tự động bấm nút **Bỏ qua quảng cáo** ngay khi xuất hiện.
+## Tính năng (v1.1.0)
+- Lọc trực tiếp `adPlacements`, `playerAds`, `adSlots` và các thẻ quảng cáo trong phản hồi JSON của YouTube trước khi trình phát nạp video.
+- Lớp tua dự phòng an toàn cho cả cụm 2 quảng cáo liên tiếp, tự khôi phục âm lượng và tốc độ phát gốc.
 - Phím tắt **`Alt + S`** bật/tắt nhanh ngay trên trang YouTube kèm thông báo trạng thái.
-- Popup theo dõi số quảng cáo đã bỏ qua.
+- Popup theo dõi số quảng cáo đã lọc/bỏ qua.
 
 ## Cách cài đặt
-1. Tải file `.zip` mới nhất tại mục [Releases](../../releases) và giải nén ra một thư mục cố định (hoặc clone repo này).
+1. Tải file `.zip` mới nhất tại mục [Releases](https://github.com/Nkhang3589/ADBlock-for-Youtube/releases) và giải nén ra một thư mục cố định.
 2. Mở trình duyệt và truy cập `chrome://extensions` (hoặc `edge://extensions`, `brave://extensions`).
 3. Bật **Developer mode** (Chế độ dành cho nhà phát triển) ở góc trên bên phải.
 4. Nhấn **Load unpacked** (Tải tiện ích đã giải nén) và chọn thư mục vừa giải nén.
